@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的博客 - 复刻 Limboy</title>
+    
+    <!-- 注意：我把 CSS 样式直接写在下面这个 style 标签里了，这样绝对不会出错 -->
+    <style>
+        /* 1. 核心升级：字体系统 */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", "Microsoft YaHei", sans-serif;
+            background-color: #fafafa;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            line-height: 1.8;
+        }
+
+        /* 2. 布局优化 */
+        header, main, footer {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* 头部设计 */
+        header {
+            margin-top: 80px;
+            margin-bottom: 60px;
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 20px;
+            font-weight: 700;
+            color: #000;
+            letter-spacing: 0.5px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #999;
+            margin-left: 20px;
+            font-size: 14px;
+            transition: color 0.2s;
+        }
+
+        nav a:hover {
+            color: #000;
+        }
+
+        /* 文章列表 */
+        .post-list {
+            list-style: none; /* 去掉讨厌的小圆点 */
+            padding: 0;
+        }
+
+        .post-list li {
+            margin-bottom: 25px;
+            display: flex;
+            align-items: baseline;
+        }
+
+        .date {
+            font-family: "Menlo", "Consolas", monospace;
+            color: #bbb;
+            font-size: 13px;
+            width: 100px;
+            flex-shrink: 0;
+        }
+
+        .title {
+            text-decoration: none;
+            color: #222;
+            font-size: 16px;
+            font-weight: 400;
+            border-bottom: 1px solid transparent;
+            transition: all 0.2s ease;
+        }
+
+        .title:hover {
+            color: #0056b3;
+            border-bottom: 1px solid #0056b3;
+        }
+
+        /* 底部 */
+        footer {
+            margin-top: 100px;
+            margin-bottom: 50px;
+            text-align: center;
+            font-size: 12px;
+            color: #ccc;
+            font-weight: 300;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Limboy.me 复刻版</div>
+        <nav>
+            <a href="#">Blog</a>
+            <a href="#">About</a>
+            <a href="#">RSS</a>
+        </nav>
+    </header>
+
+    <main>
+        <ul class="post-list">
+            <li>
+                <span class="date">2023-10-24</span>
+                <a href="#" class="title">这是我的第一篇博客文章</a>
+            </li>
+            <li>
+                <span class="date">2023-09-15</span>
+                <a href="#" class="title">学习如何使用 AI 写代码</a>
+            </li>
+            <li>
+                <span class="date">2023-08-01</span>
+                <a href="#" class="title">极简主义设计的美学</a>
+            </li>
+             <li>
+                <span class="date">2023-05-20</span>
+                <a href="#" class="title">复刻网站其实很简单</a>
+            </li>
+        </ul>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 基于 Limboy 风格构建</p>
+    </footer>
+
+</body>
+</html>
